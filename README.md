@@ -1,6 +1,6 @@
 # Son Saniye
 
-Tek parmakla oynanan, mobil tarayıcılar için hazırlanmış refleks oyunu prototipi. Harici kütüphane, sunucu veya kurulum gerekmez.
+Tek parmakla oynanan, mobil tarayıcılar için hazırlanmış refleks oyunu. Kurulum veya harici kütüphane gerekmez.
 
 ## Oyna
 
@@ -9,15 +9,23 @@ Tek parmakla oynanan, mobil tarayıcılar için hazırlanmış refleks oyunu pro
 
 ## Kontroller
 
-Oyun alanının herhangi bir yerine dokun/tıkla. Klavyede `Space` veya `Enter` da kullanılabilir. Gösterge yeşil (bazı ileri turlarda mavi) bölgedeyken dokun. Yanlış dokunuş veya yanma uyarısı sırasında dokunmak bir can götürür; üç can bitince tur sona erer.
+Oyuna başladıktan sonra oyun alanının herhangi bir yerine dokun/tıkla. Klavyede `Space` veya `Enter`. Gösterge hedef bölgedeyken dokun. 3 canın var; yanlış dokunuş can götürür.
 
-## İlerleme
+## Bölümler
 
-Her beş isabet yeni bir bölüm açar. Bölümler ilerledikçe gösterge hızlanır, hedef küçülür ve yeni görsel temalar/yanma uyarısı/ters yön gibi sürprizler devreye girer. En yüksek puan cihazda saklanır.
+Her 5 başarılı dokunuşta yeni bölüm açılır. İlk beş bölümün her birinin kendi görünümü ve mekaniği vardır:
 
-## Geliştirme ve gelir modeli
+1. **Isınma:** Tek, geniş yeşil hedef; temel zamanlama.
+2. **Yanma Odası:** Rastgele yanma uyarısı belirir; uyarı sırasında dokunmamak gerekir. Hedef daralır.
+3. **Ters Dünya:** Gösterge bazı turlarda kısa süre ters yönde hareket eder.
+4. **Sahte Hedef:** Kırmızı tuzak bölgesi eklenir; yeşile dokun, kırmızıdan kaçın.
+5. **Çift Kapı:** İki farklı yeşil hedef alanından biri isabet için yeterlidir.
 
-Bu sürüm reklam SDK'sı veya uygulama içi satın alma içermez. Ücretli özellik ya da reklam açmadan önce mağaza sürümü, gizlilik bildirimi ve uygun reklam/IAP entegrasyonu gerekir. Şu an amaç oynanışı doğrulanabilir ve kolayca paylaşılabilir bir prototip olarak test etmektir.
+Beşinci bölümden sonra bu mekanikler hız ve hedef genişliği artan Ustalık modunda sürer.
+
+## Gelir modeli
+
+Bu web prototipi reklam veya uygulama içi satın alma içermez. Önce oyun döngüsünü test ediyoruz; mağaza dağıtımı ve gelir entegrasyonu için ayrıca platform uyumlu reklam/IAP, gizlilik bildirimi ve kullanıcı testi gerekir.
 
 ## Lisans
 
